@@ -85,7 +85,7 @@ jobs:
                   provenance: mode=max
                   no-cache: true
 
-            - uses: sigstore/cosign-installer@v4.1.3
+            - uses: sigstore/cosign-installer@v4.1.4
 
             - name: Sign image (keyless)
               run: cosign sign --yes "${IMAGE}@${{ steps.build.outputs.digest }}"
